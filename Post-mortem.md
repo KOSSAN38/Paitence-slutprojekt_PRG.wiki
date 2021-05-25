@@ -15,7 +15,7 @@ Planerings arbetet är lite konstigt eftersom att det började med att jag skull
 Vecka 19 spenderades mycket tid att komma på ett nytt projekt jag kunde göra, fick då hjälp av Carl och gjorde typ hans projekt och hjälpte varandra på vägen lite, sedan sitta hemma och planera om databasen lite samt hur projektet skulle se ut.
 Vecka 20 gjorde jag klart det mesta, allt fungerade både med databasen och programmet, man ser alla topscores i en meny som man klickar på. Det enda som kan göras om är en ny vy på det hela.
 
-##Positiva erfarenheter
+## Positiva erfarenheter
 
 
 
