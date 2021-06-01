@@ -4,7 +4,7 @@
 
 
 
-Syftet med arbetet var att göra en tålamod-testare, hur lännge du kan hålla upp programmet innan du stänger ner det. Sedan att du skulle kunna spara dina längsta tider/högsta highscore, inspirationen började genom att jag pratade med carl om vad han skulle göra, men sedan bestämde mig för att göra pong till en början av projektet, men det fungerade inte och var lite över min nivå kände jag, så jag jobbade med Calle och vi hjälpte varandra lite fram och tillbaka för att få en fungerande paitience-tester..
+Syftet med arbetet var att göra en tålamod-testare, hur lännge du kan hålla upp programmet innan du stänger ner det. Sedan att du skulle kunna spara dina längsta tider/högsta highscore, inspirationen började genom att jag pratade med klasskamrater om vad de skulle göra, men sedan bestämde mig för att göra pong till en början av projektet, men det fungerade inte och jag märkte att pong låg lite över min nivå kände jag, så jag jobbade med Calle och vi hjälpte varandra lite fram och tillbaka för att få en fungerande paitience-tester..
 
 ## Bakgrund
 
